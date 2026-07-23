@@ -1,0 +1,18 @@
+*{
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+#input-item{
+    background-color: white;
+    color:gray;
+
+}
+#addButton{
+    color: wheat;
+    background-color: rgb(255, 145, 0);
+    
+}
+#adder{
+    
+}
